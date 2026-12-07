@@ -120,6 +120,12 @@
       "skus": []
     },
     {
+      "url": "https://allesclinx.com/insights/the-substitute-sku-problem/",
+      "http_status": 200,
+      "title": "The Substitute SKU Problem - Alle’s ClinX",
+      "skus": []
+    },
+    {
       "url": "https://allesclinx.com/insights/the-wiping-trajectory-problem/",
       "http_status": 200,
       "title": "The Wiping-Trajectory Problem - Alle’s ClinX",
@@ -1485,12 +1491,6 @@
       "url": "https://allesclinx.com/knowledge/library/cleaning-housekeeping/housekeeping-workflows/why-handover-matters-between-housekeeping-shifts/hi.html",
       "http_status": 200,
       "title": "Housekeeping shift handover à¤à¥à¤¯à¥à¤ à¤à¤°à¥à¤°à¥ à¤¹à¥ | Alle's ClinX",
-      "skus": []
-    },
-    {
-      "url": "https://allesclinx.com/knowledge/library/disinfection-infection-prevention/",
-      "http_status": 200,
-      "title": "Disinfection & Infection Prevention | Alle's ClinX Knowledge",
       "skus": []
     },
     {
